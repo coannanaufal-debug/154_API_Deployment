@@ -32,4 +32,12 @@ app.use(async (req, res, next) => {
 
 app.use("/api", require("./Router/Api"));
 
+const PORT = process.env.PORT || 3000;
+
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server is running on http://localhost:${PORT}`);
+    });
+}
+
 module.exports = app;
