@@ -1,5 +1,5 @@
 const express = require('express');
-const connectDatabase = require('./config/db');
+const connectDatabase = require('./config/DB');
 
 const app = express();
 
@@ -30,6 +30,6 @@ app.use(async (req, res, next) => {
     }
 });
 
-app.use("/api", require("./routes/api"));
+app.use("/api", require("./Router/Api"));
 
 module.exports = app;
