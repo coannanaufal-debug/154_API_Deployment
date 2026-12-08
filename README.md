@@ -1,14 +1,16 @@
-Register
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 103258" src="https://github.com/user-attachments/assets/41b4db49-390e-404e-926a-e763a5ef66d0" />
-Login
-<img width="3098" height="2072" alt="Screenshot 2026-11-24 103320" src="https://github.com/user-attachments/assets/82f45973-2ff1-4241-aa64-3cc74251b446" />
-Post komik
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 104048" src="https://github.com/user-attachments/assets/b6824b22-a87d-438e-b235-38c2c4858b83" />
-GET
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 104113" src="https://github.com/user-attachments/assets/86cc5fb0-7fbb-4049-bf34-3df0f171b45a" />
-GET by ID
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 104121" src="https://github.com/user-attachments/assets/8189706a-950a-40c4-a610-f1e431124fb5" />
-PUT
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 104144" src="https://github.com/user-attachments/assets/01b40140-3ab9-4cd2-ab78-7215404a9974" />
-DELETE
-<img width="3120" height="2080" alt="Screenshot 2026-11-24 104156" src="https://github.com/user-attachments/assets/3094ea25-5e2d-465f-ae80-1f47ec1add19" />
+register :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104351" src="https://github.com/user-attachments/assets/d509bf76-3ed6-4c66-abaa-fae75858f0fa" />
+login : 
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104434" src="https://github.com/user-attachments/assets/ec7d724e-ab0e-48d2-8fc9-59253f9a70f3" />
+post komik :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104715" src="https://github.com/user-attachments/assets/c5545a3d-d436-4d31-b700-71c8d3376e0b" />
+get komik :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104745" src="https://github.com/user-attachments/assets/4c24c170-de28-4894-8bf1-890695a96e3f" />
+get by ID :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104759" src="https://github.com/user-attachments/assets/a176e9b1-040a-43ee-ae1a-e64465c4ad10" />
+put komik :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104823" src="https://github.com/user-attachments/assets/5b5fe237-c2f5-434b-9cf3-537932febe99" />
+delete komik :
+<img width="3120" height="2080" alt="Screenshot 2026-12-08 104833" src="https://github.com/user-attachments/assets/1530305d-6ab8-4787-8abe-5835701f274e" />
+
+
