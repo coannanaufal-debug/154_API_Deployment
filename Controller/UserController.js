@@ -80,7 +80,7 @@ async function login(req, res) {
             },
             process.env.JWT_SECRET,
             {
-                expiresIn: process.env.JWT_EXPIRES || "1d"
+                expiresIn: process.env.JWT_EXPIRES || process.env.JWT_EXPIRE || "1d"
             }
         );
 
